@@ -348,3 +348,20 @@ Dayananda Sagar Academy of Technology and Management
 **Language:** Python
 
 **Environment:** Authorized Local Testing Lab
+## Project Screenshots
+
+### 1. Local Testing Application
+![Local Testing Application](screenshots/01-local-application.png)
+
+### 2. Scanner Execution
+![Scanner Execution](screenshots/02-scanner-execution.png)
+
+### 3. Security Finding Detection
+![Security Finding Detection](screenshots/03-finding-detection.png)
+
+### 4. Scan History Dashboard
+![Scan History Dashboard](screenshots/04-scan-history-dashboard.png)
+
+### 5. Final Assessment
+![Final Assessment](screenshots/05-assessment-conclusion.png)
+
