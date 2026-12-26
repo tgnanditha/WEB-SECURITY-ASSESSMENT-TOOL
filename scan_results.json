@@ -1,8 +1,0 @@
-{
-    "project": "Web Security Assessment Tool",
-    "target": "http://127.0.0.1:5055",
-    "assessment_type": "Authorized Local Lab",
-    "scan_date": "27-12-2026 00:15:24",
-    "total_findings": 0,
-    "findings": []
-}
